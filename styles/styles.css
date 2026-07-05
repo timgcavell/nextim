@@ -3,7 +3,7 @@
 :root {
   --clr-bg: #fdfbf5;
   --clr-text: #0b4d47;
-  --clr-accent: #c54e4e;
+  --clr-accent: #c8621f;
   --clr-accent-text: white;
   --clr-link: #313435;
   --clr-code-text: #360c97;
@@ -36,9 +36,26 @@ nav {
   display: flex;
 }
 
-article {
-  max-width: 100%;
-  line-height: 1.7rem;
+p {
+  line-height: 1.5rem;
+}
+
+li {
+  padding: .4em;
+}
+
+dt {
+  margin-top: 0.6em;
+}
+
+dd {
+  margin: 0.1em 0 0.1em 1em;
+  color: var(--clr-text);
+}
+
+.email {
+  display: inline-block;
+  margin-bottom: 0.5em;
 }
 
 a {
@@ -48,8 +65,9 @@ a {
   border-style: dotted;
 }
 
-li {
-  padding: .4em;
+a:hover,
+a:focus {
+  color: var(--clr-accent);
 }
 
 code {
@@ -63,11 +81,6 @@ pre code {
   overflow: auto;
   padding: 1em;
   line-height: 1.3em;
-}
-
-a:hover,
-a:focus {
-  color: var(--clr-accent);
 }
 
 .nav-link {
