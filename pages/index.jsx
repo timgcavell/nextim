@@ -16,11 +16,11 @@ export default function Index() {
           <h1>Tim Cavell</h1>
           <h2>Staff Software Engineer · Austin, TX</h2>
           <p>
-            I'm a software engineer working mostly in Go, focused on identity
-            and authentication systems: distributed services, event-driven
-            data platforms, and the infrastructure behind secure auth. I also
-            have deep experience with client and OS-level integrations on
-            macOS and Windows.
+            Staff software engineer with 10 years of experience in scalable
+            backend systems, high-throughput message processing,
+            event-driven data platforms, identity and authentication
+            infrastructure, deep client/OS integration across macOS,
+            Windows, and Linux, and software supply-chain security.
           </p>
         </header>
 
@@ -37,7 +37,13 @@ export default function Index() {
         </section>
 
         <section>
-          <h3>Tech</h3>
+          <h3>Technical Skills</h3>
+          <p>
+            <strong>AI:</strong> Built agent skills for automated test-plan
+            generation and code review enforcement; use AI daily across
+            planning, implementation, review, monitoring, and incident
+            response
+          </p>
           <p>
             <strong>Languages:</strong> Go, Swift, C#, JavaScript / Node.js
           </p>
@@ -46,10 +52,21 @@ export default function Index() {
             (SQS, S3, EKS, IoT Core), Datadog, Terraform
           </p>
           <p>
-            <strong>Platform internals:</strong> macOS internals and user management,
-            Authorization Plug-ins, PAM, Endpoint Security, Windows
-            credential providers, passwordless auth, code signing
+            <strong>Platform expertise:</strong> macOS internals and user
+            management, Authorization Plug-ins, PAM stack, Endpoint
+            Security, Windows credential providers and password management
           </p>
+        </section>
+
+        <section>
+          <h3>Education</h3>
+          <dl>
+            <dt><strong>University of Arkansas</strong></dt>
+            <dd>
+              B.S. in Information Systems (Business Administration), minor
+              in Computer Science, magna cum laude, 2012–2016
+            </dd>
+          </dl>
         </section>
 
         <section>
