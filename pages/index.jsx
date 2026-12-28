@@ -16,11 +16,13 @@ export default function Index() {
           <h1>Tim Cavell</h1>
           <h2>Staff Software Engineer · Austin, TX</h2>
           <p>
-            Staff software engineer with 10 years of experience in scalable
-            backend systems, high-throughput message processing,
-            event-driven data platforms, identity and authentication
-            infrastructure, deep client/OS integration across macOS,
-            Windows, and Linux, and software supply-chain security.
+            Staff software engineer with 10 years building and operating
+            distributed backend systems: event-driven data platforms,
+            high-throughput message processing, and control-plane-to-fleet
+            state propagation across large device fleets. Depth in
+            cryptographic key management, identity and authentication
+            infrastructure, software supply-chain security, and deep
+            client/OS integration across macOS, Windows, and Linux.
           </p>
         </header>
 
@@ -39,10 +41,10 @@ export default function Index() {
         <section>
           <h3>Technical Skills</h3>
           <p>
-            <strong>AI:</strong> Built agent skills for automated test-plan
-            generation and code review enforcement; use AI daily across
-            planning, implementation, review, monitoring, and incident
-            response
+            <strong>AI:</strong> Built agent skills for code review enforcement
+            and for tracking architecture across parallel projects; use AI
+            daily across planning, implementation, review, monitoring, and
+            incident response
           </p>
           <p>
             <strong>Languages:</strong> Go, Swift, C#, JavaScript / Node.js
