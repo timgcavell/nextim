@@ -63,8 +63,7 @@ export default function Index() {
           <dl>
             <dt><strong>University of Arkansas</strong></dt>
             <dd>
-              B.S. in Information Systems (Business Administration), minor
-              in Computer Science, magna cum laude, 2012–2016
+              B.S.B.A. in Information Systems, minor in Computer Science, magna cum laude, 2012–2016
             </dd>
           </dl>
         </section>
